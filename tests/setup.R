@@ -69,8 +69,7 @@ nppes_tbl <-
 		skip = 1
 	) 
 
-nppes_df <- 
-	data.frame( nppes_tbl )
+nppes_df <- data.frame( nppes_tbl )
 # nppes_fn <- file.path( path.expand( "~" ) , "NPPES" , "this_file.rds" )
 # saveRDS( nppes_df , file = nppes_fn , compress = FALSE )
 # nppes_df <- readRDS( nppes_fn )
